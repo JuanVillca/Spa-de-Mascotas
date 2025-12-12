@@ -1,0 +1,67 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Spa Mascotas</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Spa de Mascotas</h1>
+    <h4>Usuario: admin</h4>
+    <h4>Contraseña: 123</h4>
+  </header>
+
+  <div id="login" class="card">
+    <h2>Inicio de Sesión</h2>
+    <input id="user" placeholder="Usuario">
+    <input id="pass" type="password" placeholder="Contraseña">
+    <button onclick="login()">Ingresar</button>
+  </div>
+
+  <div id="app" style="display:none;">
+    <nav>
+      <button onclick="show('registro')">Registro</button>
+      <button onclick="show('agenda')">Agenda</button>
+      <button onclick="show('catalogo')">Catalogo</button>
+      <button onclick="logout()" class="logout">Cerrar Sesión</button>
+    </nav>
+
+    <section id="registro" class="mod card" style="display:none;">
+      <h2>Registro de Dueño</h2>
+      <input id="dnombre" placeholder="Nombre">
+      <input id="dtelefono" placeholder="Teléfono">
+      <input id="dcorreo" placeholder="Correo">
+
+      <h2>Registro de Mascota</h2>
+      <input id="mnombre" placeholder="Nombre">
+      <input id="mespecie" placeholder="Especie">
+      <input id="mraza" placeholder="Raza">
+      <button onclick="registrar()">Registrar</button>
+      <p id="reg-out"></p>
+    </section>
+
+    <section id="agenda" class="mod card" style="display:none;">
+      <h2>Agenda</h2>
+      <input id="afecha" type="date">
+      <input id="ahora" type="time">
+      <input id="amascota" placeholder="Mascota">
+      <input id="aserv" placeholder="Servicio">
+      <button onclick="agendar()">Agendar</button>
+      <p id="ag-out"></p>
+    </section>
+
+    <section id="catalogo" class="mod card" style="display:none;">
+      <h2>Catálogo</h2>
+      <div id="items" class="grid"></div>
+
+      <h3>Carrito</h3>
+      <ul id="carrito"></ul>
+      <p id="total"></p>
+    </section>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>
